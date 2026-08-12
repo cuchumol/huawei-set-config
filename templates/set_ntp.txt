@@ -1,0 +1,6 @@
+{% if mgmt_vrf %}
+ntp unicast-server 10.10.10.10 vpn-instance {{ mgmt_vrf }}
+{% else %}
+ntp unicast-server 10.10.10.10
+{% endif %}
+commit

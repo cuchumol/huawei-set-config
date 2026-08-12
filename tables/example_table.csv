@@ -1,0 +1,3 @@
+mgmt_ip,sysname,vrf
+10.10.10.1,TEST-SW1,Management
+10.10.10.2,TEST-SW2,

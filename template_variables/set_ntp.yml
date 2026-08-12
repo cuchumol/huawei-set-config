@@ -1,0 +1,6 @@
+---
+template_filename: "templates/set_ntp.txt"
+mgmt_ip: "mgmt_ip"
+mgmt_sysname: 'sysname'
+data:
+  mgmt_vrf: "vrf"
